@@ -1,10 +1,38 @@
 body {
-      background: lightblue;
-    }
+  background: lightblue;
+}
 
 .dog-img {
-      max-height: 300px;
-      object-fit: cover;
-      border-radius: 10px;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+#perro {
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  max-width: 400px;
+  margin: auto;
+}
+
+.btn-primary {
+  background: #329EC2;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 25px;
+  font-weight: bold;
+  transition: transform 0.2s;
+}
+
+
+.btn-primary:hover {
+  transform: scale(1.05);
+  background: #21748F;
+}
+
+h1{
+      color:white;
 }

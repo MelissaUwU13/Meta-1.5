@@ -2,13 +2,13 @@
       try {
         const response = await fetch("https://dog.ceo/api/breeds/image/random");
         const data = await response.json();
-        // Crear imagen
         const img = document.createElement("img");
+
         img.src = data.message;
         img.alt = "Perrito";
         img.className = "dog-img img-fluid";
         
-        const container = document.getElementById("dogContainer");
+        const container = document.getElementById("perro");
         container.innerHTML = ""; // Limpia anterior
         container.appendChild(img); 
       } catch (error) {
